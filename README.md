@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=240&section=header&text=TECH%20GOD&fontSize=76&fontColor=00ff41&animation=fadeIn&fontAlignY=38&desc=root%40techgod143%3A~%23%20whoami&descAlignY=60&descSize=22&descColor=00ff41" width="100%" />
+<img src="./assets/matrix.svg" width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=800&color=00FF41&center=true&vCenter=true&width=620&lines=Access+Granted+%E2%9C%85;WhatsApp+Bot+Developer;JavaScript+%2B+Python;Code+%E2%80%A2+Deploy+%E2%80%A2+Repeat" alt="Typing SVG" /></a>
 
