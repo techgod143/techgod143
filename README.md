@@ -1,132 +1,89 @@
 <div align="center">
 
-# 🔐 TECH GOD
+<img src="./assets/matrix.svg" width="100%" />
 
-### `ENCRYPTED`
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=800&color=00FF41&center=true&vCenter=true&width=620&lines=Access+Granted+%E2%9C%85;WhatsApp+Bot+Developer;JavaScript+%2B+Python;Code+%E2%80%A2+Deploy+%E2%80%A2+Repeat" alt="Typing SVG" /></a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=techgod143&label=Visitors&color=00ff41&style=for-the-badge&base=1000" />
+  <img src="https://img.shields.io/github/followers/techgod143?label=Followers&style=for-the-badge&color=00ff41&labelColor=000000" />
+  <img src="https://img.shields.io/github/stars/techgod143?label=Stars&style=for-the-badge&color=00ff41&labelColor=000000" />
+</p>
+
+<img src="./assets/solar-system.svg" width="100%" />
+
+<img src="./assets/ball-game.svg" width="100%" />
+
+<img src="./assets/snake-game.svg" width="100%" />
 
 </div>
 
-```text
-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
+```bash
+root@techgod143:~# whoami
+Tech God — WhatsApp Bot Developer
+Rampur, Uttar Pradesh, India
+
+root@techgod143:~# cat skills.txt
+JavaScript | Python | Node.js | HTML | CSS
+MongoDB | Heroku | Docker | Git | Android
+
+root@techgod143:~# ./run.sh
+[✓] Bot deployed successfully
+[✓] YouTube videos uploading...
+[✓] Music in my soul, code in my blood
+
+root@techgod143:~# echo $FUN_FACT
+"I am funny bro 😎 — code and comedy, both!"
 ```
 
 <div align="center">
 
-`AES-256-CBC • Access Restricted`
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)
+![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![Heroku](https://img.shields.io/badge/Heroku-000000?style=for-the-badge&logo=heroku&logoColor=9E7CC3)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41)
+![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![Android](https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android&logoColor=3DDC84)
+
+<a href="https://github.com/techgod143/TECH-GOD-BUG-BOT">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=techgod143&repo=TECH-GOD-BUG-BOT&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41&icon_color=00ff41" />
+</a>
+<a href="https://github.com/techgod143/YouTube">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=techgod143&repo=YouTube&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41&icon_color=00ff41" />
+</a>
+
+<a href="https://github.com/techgod143/MUSIC-GOD">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=techgod143&repo=MUSIC-GOD&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41&icon_color=00ff41" />
+</a>
+<a href="https://github.com/techgod143/SafeUM">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=techgod143&repo=SafeUM&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41&icon_color=00ff41" />
+</a>
+
+<img src="https://github-readme-stats.vercel.app/api?username=techgod143&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41&icon_color=00ff41&include_all_commits=true&count_private=true" height="180" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=techgod143&theme=dark&hide_border=true&background=000000&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" height="180" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=techgod143&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=techgod143&theme=matrix&no-frame=true&column=7" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=techgod143&theme=react-dark&hide_border=true&area=true&bg_color=000000&color=00ff41&line=00ff41&point=ffffff" width="100%" />
+
+<a href="https://www.youtube.com/@techgod143"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF0000" /></a>
+<a href="https://instagram.com/musicgod143"><img src="https://img.shields.io/badge/@musicgod143-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+<a href="https://instagram.com/techgod143"><img src="https://img.shields.io/badge/@techgod143-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+<a href="https://github.com/techgod143"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41" /></a>
+
+```bash
+root@techgod143:~# exit
+logout — Code • Music • Friendship
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003300,100:000000&height=120&section=footer" width="100%" />
 
 </div>
