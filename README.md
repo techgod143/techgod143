@@ -33,7 +33,7 @@ root@techgod143:~# ./run.sh
 [✓] Music in my soul, code in my blood
 
 root@techgod143:~# echo $FUN_FACT
-"I am funny bro 😎 — code bhi, comedy bhi!"
+"I am funny bro 😎 — code and comedy, both!"
 ```
 
 <div align="center">
@@ -81,7 +81,7 @@ root@techgod143:~# echo $FUN_FACT
 
 ```bash
 root@techgod143:~# exit
-logout — Code • Music • Dosti
+logout — Code • Music • Friendship
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003300,100:000000&height=120&section=footer" width="100%" />
