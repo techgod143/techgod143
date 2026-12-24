@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+<rect width="900" height="360" rx="18" fill="#07130b"/>
+<rect x="30" y="30" width="840" height="300" fill="none" stroke="#00e676" stroke-width="4" rx="10"/>
+<line x1="450" y1="30" x2="450" y2="330" stroke="#00e676" stroke-width="3" stroke-dasharray="12 12" opacity="0.7"/>
+<circle cx="450" cy="180" r="55" fill="none" stroke="#00e676" stroke-width="3" opacity="0.6"/>
+<text x="450" y="70" text-anchor="middle" font-family="Verdana" font-weight="bold" font-size="26" fill="#ffffff">🏓 TECH GOD BALL GAME</text>
+<text x="360" y="115" text-anchor="middle" font-family="Verdana" font-weight="bold" font-size="34" fill="#00e676">143</text>
+<text x="540" y="115" text-anchor="middle" font-family="Verdana" font-weight="bold" font-size="34" fill="#ffea00">143</text>
+<rect x="55" y="130" width="16" height="100" rx="8" fill="#00e5ff">
+<animate attributeName="y" values="60;200;90;220;60" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="829" y="130" width="16" height="100" rx="8" fill="#ff4081">
+<animate attributeName="y" values="220;70;200;80;220" dur="4s" repeatCount="indefinite"/></rect>
+<circle r="16" fill="#ffffff">
+<animateMotion dur="4s" repeatCount="indefinite" path="M 90,180 L 450,70 L 810,180 L 450,300 L 90,180"/>
+</circle>
+<circle r="26" fill="#ffffff" opacity="0.18">
+<animateMotion dur="4s" repeatCount="indefinite" path="M 90,180 L 450,70 L 810,180 L 450,300 L 90,180"/>
+</circle>
+<text x="450" y="322" text-anchor="middle" font-family="Verdana" font-size="16" fill="#b9f6ca">Code • Play • Repeat</text>
+</svg>
