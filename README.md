@@ -14,6 +14,23 @@
 
 ---
 
+## 🎮 Animated Zone
+
+<div align="center">
+
+### 🪐 Solar System — Full Motion
+<img src="./assets/solar-system.svg" width="100%" alt="Animated Solar System" />
+
+### 🏓 Ball Game
+<img src="./assets/ball-game.svg" width="100%" alt="Animated Ball Game" />
+
+### 🐍 Snake Game
+<img src="./assets/snake-game.svg" width="100%" alt="Animated Snake Game" />
+
+</div>
+
+---
+
 ## ⚡ About Me
 
 ```javascript
